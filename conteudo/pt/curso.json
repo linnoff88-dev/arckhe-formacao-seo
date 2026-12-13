@@ -2,23 +2,23 @@
   "id": "formacao-seo-fundacao-v72",
   "lang": "pt-BR",
   "url": "https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/",
-  "nome": "arckhéSEO 1 — Fundação: o raio-x e o alicerce do seu site",
-  "sub": "Formação arckhéSEO · curso 1 de 7",
+  "nome": "ARCKHÉSEO 1 — Fundação: o raio-x e o alicerce do seu site",
+  "sub": "Formação ARCKHÉSEO · curso 1 de 7",
   "volta": {
-    "t": "Área arckhéSEO",
+    "t": "Área ARCKHÉSEO",
     "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
-    "rot": "Formação arckhéSEO",
+    "rot": "Formação ARCKHÉSEO",
     "t": "Curso 1 de 7",
     "texto": "Com o alicerce de pé, o curso 2 ensina a escrever as páginas que só você pode escrever: entidade, território e dado próprio.",
     "link": "Ir para o curso 2",
     "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/"
   },
-  "rodape": "ARCKHÉ · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.arckhé.pro/seo</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">método arckhéSEO (MIT)</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">arckhé.club</a>",
+  "rodape": "ARCKHÉ · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.ARCKHÉ.pro/seo</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">método ARCKHÉSEO (MIT)</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">ARCKHÉ.club</a>",
   "videos": {
     "seo-pratica": {
-      "titulo": "arckhéSEO na prática: o método em 10 etapas",
+      "titulo": "ARCKHÉSEO na prática: o método em 10 etapas",
       "duracao": "6 min 51 s",
       "mp4": "https://github.com/linnoff88-dev/arckhe-seo-pratica/releases/download/video-v2.0.0/seo-pratica-completo-16x9.mp4",
       "vtt": "assets/vtt/seo-pratica.vtt",
@@ -27,12 +27,12 @@
     }
   },
   "inicio": {
-    "kicker": "Formação arckhéSEO · curso 1 de 7 · 8 aulas",
+    "kicker": "Formação ARCKHÉSEO · curso 1 de 7 · 8 aulas",
     "titulo": "Fundação: o raio-x e o alicerce do seu site",
     "lead": "Antes de escrever qualquer página nova, olhe o seu site como o buscador olha. Em oito aulas você faz o raio-x só de leitura, verifica o site no Search Console e no Bing, acerta canônico, sitemap e robots.txt, tira do índice o que é raso e avisa os buscadores. Tudo de graça, com scripts abertos.",
     "cta": "Começar pela aula 1",
     "cta2": {
-      "t": "Ver a área arckhéSEO",
+      "t": "Ver a área ARCKHÉSEO",
       "href": "https://linnoff88-dev.github.io/arckhe-ai/"
     },
     "capa_alt": "Dona de uma pequena oficina de cerâmica olha com atenção a tela do notebook, sentada à mesa de trabalho.",
@@ -75,13 +75,13 @@
         ]
       },
       {
-        "t": "Onde este curso entra na Formação arckhéSEO",
+        "t": "Onde este curso entra na Formação ARCKHÉSEO",
         "itens": [
           "<b>1 Fundação</b> (este curso): o alicerce técnico. Sem ele, nenhum conteúdo rende.",
           "<b>2 Conteúdo</b> e <b>3 Medição</b>: as páginas que só você pode escrever e o número que importa, o das buscas sem a sua marca.",
           "<b>4 Nas IAs</b>, <b>5 Com Agentes</b> e <b>6 Profissional</b>: painéis oficiais de IA, agentes fazendo o repetitivo e SEO como serviço.",
           "<b>7 Sistemas</b>: as 5 ferramentas abertas do seo-sistemas, o seu Semrush aberto.",
-          "Todos seguem o <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">método arckhéSEO</a>, aberto (MIT), aplicado no portal, no site de notícias e no de eventos do ARCKHÉ."
+          "Todos seguem o <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">método ARCKHÉSEO</a>, aberto (MIT), aplicado no portal, no site de notícias e no de eventos do ARCKHÉ."
         ]
       }
     ],

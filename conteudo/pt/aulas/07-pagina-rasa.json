@@ -44,7 +44,7 @@
         {"titulo": "Por quê", "sub": "três achados",
          "texto": ["Cada ficha tinha de 170 a 240 palavras. Duas fichas sorteadas compartilhavam 47% do vocabulário, e a descrição era copiada da página do curso.", "O índice /cursos/ pesava 481 KB de HTML."],
          "exemplo": {"rot": "Leitura", "texto": "Para o buscador, eram centenas de variações da mesma página."}},
-        {"titulo": "A regra", "sub": "método arckhéSEO",
+        {"titulo": "A regra", "sub": "método ARCKHÉSEO",
          "texto": ["Página sem conteúdo suficiente recebe noindex e sai do sitemap até ter corpo. Rota em série só entra no sitemap com conteúdo único e dado específico daquele item.", "O enriquecimento das fichas, com dado real e trava anti-invenção, é assunto do curso 2."]},
         {"titulo": "O sinal de alerta", "sub": "Plano B",
          "texto": ["Queda geral depois de publicar muito é sinal de conteúdo em escala. O que fazer: parar, auditar, fundir ou remover as fracas e baixar a cadência."]}
@@ -117,7 +117,7 @@
       "links": [
         {"t": "Google: bloquear indexação com noindex (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/block-indexing", "icone": "lupa"},
         {"t": "Google: políticas de spam, conteúdo em escala (inglês)", "href": "https://developers.google.com/search/docs/essentials/spam-policies", "icone": "escudo"},
-        {"t": "Checklist de publicação do arckhéSEO", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"}
+        {"t": "Checklist de publicação do ARCKHÉSEO", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/CHECKLIST.md", "icone": "check"}
       ]
     }
   ]

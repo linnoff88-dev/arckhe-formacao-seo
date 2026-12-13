@@ -5,7 +5,7 @@
   "titulo": "How Google, Bing, and AI find a website",
   "titulo_curto": "How they find your site",
   "minutos": 14,
-  "lead": "Writing more pages won't help if the search engine can't read the ones you already have. This lesson shows the path a page takes until it appears in a search or an AI answer, the three principles of the arckhéSEO method, and Google's official 2026 yardstick for telling foundation from fad.",
+  "lead": "Writing more pages won't help if the search engine can't read the ones you already have. This lesson shows the path a page takes until it appears in a search or an AI answer, the three principles of the ARCKHÉSEO method, and Google's official 2026 yardstick for telling foundation from fad.",
   "objetivo": "explain the path of crawling, indexing, showing, and citing, and choose what to do first on your site.",
   "competencias": [
     "explain-crawling-and-indexing",
@@ -17,7 +17,7 @@
       "t": "The path of a page to search and AI answers"
     },
     {
-      "t": "The three principles of the arckhéSEO method"
+      "t": "The three principles of the ARCKHÉSEO method"
     },
     {
       "t": "What Google's May 2026 guide says about AI"
@@ -304,17 +304,17 @@
           "icone": "lupa"
         },
         {
-          "t": "arckhéSEO method: usage guide",
+          "t": "ARCKHÉSEO method: usage guide",
           "href": "https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/",
           "icone": "lista"
         },
         {
-          "t": "arckhéSEO in practice video page",
+          "t": "ARCKHÉSEO in practice video page",
           "href": "https://linnoff88-dev.github.io/arckhe-seo-pratica/videos/",
           "icone": "video"
         },
         {
-          "t": "arckhéSEO Area in Eventos",
+          "t": "ARCKHÉSEO Area in Eventos",
           "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "camadas"
         }

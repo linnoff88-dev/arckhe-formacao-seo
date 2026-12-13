@@ -5,7 +5,7 @@
   "titulo": "Cómo Google, Bing y las IA encuentran un sitio",
   "titulo_curto": "Cómo encuentran el sitio",
   "minutos": 14,
-  "lead": "Escribir más páginas no sirve si el buscador no puede leer las que ya tienes. Esta clase te muestra el camino que recorre una página hasta aparecer en una búsqueda o en una respuesta de IA, los tres principios del método arckhéSEO y la vara oficial de Google de 2026 para separar lo fundamental de la moda.",
+  "lead": "Escribir más páginas no sirve si el buscador no puede leer las que ya tienes. Esta clase te muestra el camino que recorre una página hasta aparecer en una búsqueda o en una respuesta de IA, los tres principios del método ARCKHÉSEO y la vara oficial de Google de 2026 para separar lo fundamental de la moda.",
   "objetivo": "explicar el camino rastrear, indexar, mostrar y citar, y elegir qué hacer primero en tu sitio.",
   "competencias": [
     "explicar-rastreo-e-indexacion",
@@ -17,7 +17,7 @@
       "t": "El camino de una página hasta la búsqueda y la respuesta de IA"
     },
     {
-      "t": "Los tres principios del método arckhéSEO"
+      "t": "Los tres principios del método ARCKHÉSEO"
     },
     {
       "t": "Qué dice la guía de Google de mayo/2026 sobre la IA"
@@ -304,17 +304,17 @@
           "icone": "lupa"
         },
         {
-          "t": "Método arckhéSEO: guía de uso",
+          "t": "Método ARCKHÉSEO: guía de uso",
           "href": "https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/",
           "icone": "lista"
         },
         {
-          "t": "Página del video arckhéSEO en la práctica",
+          "t": "Página del video ARCKHÉSEO en la práctica",
           "href": "https://linnoff88-dev.github.io/arckhe-seo-pratica/videos/",
           "icone": "video"
         },
         {
-          "t": "Área arckhéSEO en Eventos",
+          "t": "Área ARCKHÉSEO en Eventos",
           "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "camadas"
         }

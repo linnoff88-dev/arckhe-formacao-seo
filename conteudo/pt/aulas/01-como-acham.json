@@ -5,12 +5,12 @@
   "titulo": "Como Google, Bing e as IAs acham um site",
   "titulo_curto": "Como acham o site",
   "minutos": 14,
-  "lead": "Escrever mais páginas não resolve se o buscador não consegue ler as que você já tem. Esta aula mostra o caminho que uma página percorre até aparecer numa busca ou numa resposta de IA, os três princípios do método arckhéSEO e a régua oficial do Google de 2026 para separar fundamento de moda.",
+  "lead": "Escrever mais páginas não resolve se o buscador não consegue ler as que você já tem. Esta aula mostra o caminho que uma página percorre até aparecer numa busca ou numa resposta de IA, os três princípios do método ARCKHÉSEO e a régua oficial do Google de 2026 para separar fundamento de moda.",
   "objetivo": "explicar o caminho rastrear, indexar, mostrar e citar, e escolher o que fazer primeiro no seu site.",
   "competencias": ["explicar-rastreio-e-indexacao", "separar-fundamento-de-moda", "definir-dado-proprio"],
   "aprende": [
     {"t": "O caminho de uma página até a busca e a resposta de IA"},
-    {"t": "Os três princípios do método arckhéSEO"},
+    {"t": "Os três princípios do método ARCKHÉSEO"},
     {"t": "O que o guia do Google de maio/2026 diz sobre IA"},
     {"t": "Fazer o primeiro teste de perguntas no seu assunto"}
   ],
@@ -136,9 +136,9 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Guia do Google: otimização para recursos de IA (inglês)", "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide", "icone": "lupa"},
-        {"t": "Método arckhéSEO: guia de uso", "href": "https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/", "icone": "lista"},
-        {"t": "Página do vídeo arckhéSEO na prática", "href": "https://linnoff88-dev.github.io/arckhe-seo-pratica/videos/", "icone": "video"},
-        {"t": "Área arckhéSEO no Eventos", "href": "https://linnoff88-dev.github.io/arckhe-ai/", "icone": "camadas"}
+        {"t": "Método ARCKHÉSEO: guia de uso", "href": "https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/", "icone": "lista"},
+        {"t": "Página do vídeo ARCKHÉSEO na prática", "href": "https://linnoff88-dev.github.io/arckhe-seo-pratica/videos/", "icone": "video"},
+        {"t": "Área ARCKHÉSEO no Eventos", "href": "https://linnoff88-dev.github.io/arckhe-ai/", "icone": "camadas"}
       ]
     }
   ]

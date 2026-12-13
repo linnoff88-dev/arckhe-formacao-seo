@@ -323,7 +323,7 @@
       "tipo": "gerador",
       "titulo": "Generate your plan with dates",
       "sub": "Pick a start date and how much time you have each week. The plan respects the exercise that asks for a week of waiting.",
-      "curso": "arckhéSEO 1 · Foundation",
+      "curso": "ARCKHÉSEO 1 · Foundation",
       "horas_padrao": 3,
       "degraus": [
         {
@@ -360,7 +360,7 @@
         }
       ],
       "txt": {
-        "titulo": "Plan — arckhéSEO 1 · Foundation",
+        "titulo": "Plan — ARCKHÉSEO 1 · Foundation",
         "inicio": "Start",
         "ritmo": "Pace",
         "termino": "Expected finish",
@@ -405,12 +405,12 @@
           "icone": "terminal"
         },
         {
-          "t": "arckhéSEO Area in Eventos",
+          "t": "ARCKHÉSEO Area in Eventos",
           "href": "https://linnoff88-dev.github.io/arckhe-ai/",
           "icone": "camadas"
         },
         {
-          "t": "Next: arckhéSEO 2 · Content",
+          "t": "Next: ARCKHÉSEO 2 · Content",
           "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/",
           "icone": "seta"
         }

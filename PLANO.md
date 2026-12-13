@@ -1,6 +1,6 @@
-# PLANO — arckhéSEO 1 · Fundação: o raio-x e o alicerce do seu site (v7.2)
+# PLANO — ARCKHÉSEO 1 · Fundação: o raio-x e o alicerce do seu site (v7.2)
 
-Curso 1 de 6 (piloto) da Formação arckhéSEO. Público: dono de site ou pequeno negócio, sem experiência em SEO. Ordem da formação: 1 → 2 → 3 → 4 → 5 → 6.
+Curso 1 de 6 (piloto) da Formação ARCKHÉSEO. Público: dono de site ou pequeno negócio, sem experiência em SEO. Ordem da formação: 1 → 2 → 3 → 4 → 5 → 6.
 
 Fontes (não alteradas): `~/projetos/seo-metodo` (docs/METODO.md, docs/CHECKLIST.md, tools/, templates/), `~/projetos/seo` (FALHAS.md, reports/ — números só da lista "Casos reais" do BRIEF), `~/projetos/seo-pratica` (vídeo), e a pesquisa `wifi/longrun/2026-10-19-formacao-seo-v72/TENDENCIAS-SEO-GEO-2026-10.md` (régua de 2026).
 
@@ -37,13 +37,13 @@ Somas à mão: melhor caminho direto 2+2+2+2 = 8; pelo desvio 1+1+2+2+2 = 8 (nã
 - Vídeo da aula 1 = o publicado (411 s). Ele repete três falas que a régua de 2026 corrige (llms.txt como "mapa para as IAs", robots "senão a IA não cita", 40–60 palavras "formato que a IA cita"); a aula 1 tem um bloco "o que mudou desde o vídeo".
 - `templates/robots.txt` põe ClaudeBot no grupo de busca; ele é de treino (Anthropic). A aula 6 mostra o modelo reorganizado por finalidade e explica a diferença; o repo de origem não muda.
 - FAQPage não aparece neste curso (fica para o curso 2, dizendo que o rich result acabou em 07/05/2026).
-- Saída do `auditoria.sh` contra www.arckhé.club capturada em 19/10/2026 entra só dentro do bloco `saida` (selo "real"), não como número de caso no texto.
+- Saída do `auditoria.sh` contra www.ARCKHÉ.club capturada em 19/10/2026 entra só dentro do bloco `saida` (selo "real"), não como número de caso no texto.
 - Ligação ChatGPT–Bing sempre como "estudo da Seer, não declaração da OpenAI".
 - Cloudflare 15/09/2026: TENDENCIAS só leu cobertura; a aula diz "confira no painel do seu site".
 
 ## Convenções para os cursos 2–6 (piloto)
-- `curso.json`: `icone` **"lupa"** em toda a formação; `nome` "arckhéSEO N — <Tema>: <promessa>"; `sub` "Formação arckhéSEO · curso N de 6"; `volta` área arckhéSEO; `lado_card` aponta o próximo curso; `inicio.kicker` "Formação arckhéSEO · curso N de 6 · 8 aulas"; `inicio.cursos` NÃO usado no piloto (os irmãos ainda não existem).
-- `inicio.blocos`: "Para quem é" / "O que você sai fazendo" / "Onde este curso entra na Formação arckhéSEO" (lista os 6 cursos em uma linha cada).
+- `curso.json`: `icone` **"lupa"** em toda a formação; `nome` "ARCKHÉSEO N — <Tema>: <promessa>"; `sub` "Formação ARCKHÉSEO · curso N de 6"; `volta` área ARCKHÉSEO; `lado_card` aponta o próximo curso; `inicio.kicker` "Formação ARCKHÉSEO · curso N de 6 · 8 aulas"; `inicio.cursos` NÃO usado no piloto (os irmãos ainda não existem).
+- `inicio.blocos`: "Para quem é" / "O que você sai fazendo" / "Onde este curso entra na Formação ARCKHÉSEO" (lista os 6 cursos em uma linha cada).
 - Aula: diagrama → passos → codigo (comando real com `saida`) → [simconversa] → pratica (2 exercícios, ids `e1`/`e2`) → quiz (4 perguntas) → resumo → links.
 - Cada aula termina o `resumo` com uma linha "Régua de 2026" quando o tema tem moda (llms.txt, FAQ, 40–60 palavras, Bing/ChatGPT).
 - Glossário `i18n/glossario.json` deste repo serve de base para os 5 seguintes.

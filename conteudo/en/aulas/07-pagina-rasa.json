@@ -102,7 +102,7 @@
         },
         {
           "titulo": "The rule",
-          "sub": "arckhéSEO method",
+          "sub": "ARCKHÉSEO method",
           "texto": [
             "A page without enough content gets noindex and stays out of the sitemap until it has a body. A page in a series only goes into the sitemap with unique content and data specific to that item.",
             "Enriching the listings, with real data and an anti-invention lock, is the topic of course 2."
@@ -262,7 +262,7 @@
           "icone": "escudo"
         },
         {
-          "t": "arckhéSEO publishing checklist",
+          "t": "ARCKHÉSEO publishing checklist",
           "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         }

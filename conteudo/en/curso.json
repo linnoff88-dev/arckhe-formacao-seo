@@ -2,23 +2,23 @@
   "id": "formacao-seo-fundacao-v72",
   "lang": "en",
   "url": "https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/en/",
-  "nome": "arckhéSEO 1 — Foundation: the X-ray and the groundwork of your site",
-  "sub": "arckhéSEO Program · course 1 of 7",
+  "nome": "ARCKHÉSEO 1 — Foundation: the X-ray and the groundwork of your site",
+  "sub": "ARCKHÉSEO Program · course 1 of 7",
   "volta": {
-    "t": "arckhéSEO Area",
+    "t": "ARCKHÉSEO Area",
     "href": "https://linnoff88-dev.github.io/arckhe-ai/"
   },
   "lado_card": {
-    "rot": "arckhéSEO Program",
+    "rot": "ARCKHÉSEO Program",
     "t": "Course 1 of 7",
     "texto": "With the foundation in place, course 2 teaches you to write the pages only you can write: entity, territory, and your own data.",
     "link": "Go to course 2",
     "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/"
   },
-  "rodape": "ARCKHÉ · open and free content · ARCKHÉ Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.arckhé.pro/seo</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">arckhéSEO method (MIT)</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">arckhé.club</a>",
+  "rodape": "ARCKHÉ · open and free content · ARCKHÉ Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/">eventos.ARCKHÉ.pro/seo</a> · <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">ARCKHÉSEO method (MIT)</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-ai/\">ARCKHÉ.club</a>",
   "videos": {
     "seo-pratica": {
-      "titulo": "arckhéSEO in practice: the method in 10 steps",
+      "titulo": "ARCKHÉSEO in practice: the method in 10 steps",
       "duracao": "6 min 51 s",
       "mp4": "https://github.com/linnoff88-dev/arckhe-seo-pratica/releases/download/video-v2.0.0/seo-pratica-completo-16x9.mp4",
       "vtt": "assets/vtt/seo-pratica.vtt",
@@ -27,12 +27,12 @@
     }
   },
   "inicio": {
-    "kicker": "arckhéSEO Program · course 1 of 7 · 8 lessons",
+    "kicker": "ARCKHÉSEO Program · course 1 of 7 · 8 lessons",
     "titulo": "Foundation: the X-ray and the groundwork of your site",
     "lead": "Before you write any new page, look at your site the way a search engine does. In eight lessons you run a read-only X-ray, verify your site in Search Console and Bing, set the canonical, sitemap, and robots.txt right, take thin pages out of the index, and notify the search engines. All free, with open scripts.",
     "cta": "Start with lesson 1",
     "cta2": {
-      "t": "See the arckhéSEO Area",
+      "t": "See the ARCKHÉSEO Area",
       "href": "https://linnoff88-dev.github.io/arckhe-ai/"
     },
     "capa_alt": "The owner of a small ceramics workshop looks closely at her notebook screen, sitting at the work table.",
@@ -75,13 +75,13 @@
         ]
       },
       {
-        "t": "Where this course fits in the arckhéSEO Program",
+        "t": "Where this course fits in the ARCKHÉSEO Program",
         "itens": [
           "<b>1 Foundation</b> (this course): the technical foundation. Without it, no content pays off.",
           "<b>2 Content</b> and <b>3 Measurement</b>: the pages only you can write and the number that matters, the one for searches without your brand.",
           "<b>4 In AIs</b>, <b>5 With Agents</b>, and <b>6 Professional</b>: official AI panels, agents doing the repetitive work, and SEO as a service.",
           "<b>7 Systems</b>: the 5 open tools of seo-sistemas, your own open Semrush.",
-          "All of them follow the <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">arckhéSEO method</a>, open (MIT), applied on the portal, the news site, and the events site of ARCKHÉ."
+          "All of them follow the <a href=\"https://github.com/linnoff88-dev/arckhe-seo-metodo\">ARCKHÉSEO method</a>, open (MIT), applied on the portal, the news site, and the events site of ARCKHÉ."
         ]
       }
     ],

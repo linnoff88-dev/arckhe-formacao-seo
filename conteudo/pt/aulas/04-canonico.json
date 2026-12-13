@@ -64,7 +64,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Como fica certo", "html": "<p>Redirecionamentos de www.arckhé.club no raio-x de 19/10/2026:</p><pre>https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 200</pre><p>As duas variações redirecionam de forma permanente para a versão com www, que responde 200.</p>"},
+          {"rot": "Como fica certo", "html": "<p>Redirecionamentos de www.ARCKHÉ.club no raio-x de 19/10/2026:</p><pre>https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 200</pre><p>As duas variações redirecionam de forma permanente para a versão com www, que responde 200.</p>"},
           {"rot": "Erros comuns", "html": "<ul><li><b>Redirecionamento temporário (302)</b> no lugar do permanente.</li><li><b>Canônico apontando para a home</b> em todas as páginas: o buscador entende que só a home vale.</li><li><b>Corrigir o HTML gerado</b> e não o gerador: o erro volta no próximo build.</li></ul>"}
         ]
       }
@@ -115,7 +115,7 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "Google: como consolidar URLs duplicadas (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls", "icone": "lupa"},
-        {"t": "Método arckhéSEO, etapa 2: fundação técnica", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md", "icone": "lista"}
+        {"t": "Método ARCKHÉSEO, etapa 2: fundação técnica", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md", "icone": "lista"}
       ]
     }
   ]

@@ -102,7 +102,7 @@
         },
         {
           "titulo": "La regla",
-          "sub": "método arckhéSEO",
+          "sub": "método ARCKHÉSEO",
           "texto": [
             "Una página sin contenido suficiente recibe noindex y sale del sitemap hasta tener cuerpo. Una ruta en serie solo entra al sitemap con contenido único y datos específicos de ese ítem.",
             "El enriquecimiento de las fichas, con datos reales y un freno contra la invención, es tema del curso 2."
@@ -262,7 +262,7 @@
           "icone": "escudo"
         },
         {
-          "t": "Checklist de publicación de arckhéSEO",
+          "t": "Checklist de publicación de ARCKHÉSEO",
           "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         }

@@ -14,7 +14,7 @@
   ],
   "aprende": [
     {
-      "t": "Download the arckhéSEO method and run the audit"
+      "t": "Download the ARCKHÉSEO method and run the audit"
     },
     {
       "t": "Read redirects, robots.txt, sitemaps, and pages"
@@ -90,7 +90,7 @@
           "titulo": "Download",
           "sub": "the method is open",
           "texto": [
-            "arckhéSEO is public, under the MIT license. You need a terminal with bash and curl: Mac and Linux already have them; on Windows, use WSL or Git Bash.",
+            "ARCKHÉSEO is public, under the MIT license. You need a terminal with bash and curl: Mac and Linux already have them; on Windows, use WSL or Git Bash.",
             "Clone the repository and go into the folder."
           ],
           "exemplo": {
@@ -157,7 +157,7 @@
         "selo": "real",
         "abas": [
           {
-            "rot": "Output on www.arckhé.club",
+            "rot": "Output on www.ARCKHÉ.club",
             "html": "<p>Excerpt of <code>auditoria.sh</code> run on 10/19/2026 (robots.txt shortened):</p><pre>== Redirecionamentos\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/  https://linnoff88-dev.github.io/arckhe-ai/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/  https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 200\n== robots.txt\n  User-Agent: *\n  Allow: /\n  (…)\n== Sitemaps\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ 83 URLs, 60 anotações hreflang\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ 100 URLs, 0 anotações hreflang\n== llms.txt: 200\n== Páginas\n-- /cursos/  [200]\n   title:     Cursos de inteligência artificial, agentes e automação | ARCKHÉ.club\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo/   hreflang:  hrefLang=\"en\" hrefLang=\"es\" hrefLang=\"pt-BR\" hrefLang=\"x-default\"\n   links internos no HTML: 334\n-- /conhecimento/  [200]\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo/   hreflang:\n   links internos no HTML: 58</pre>"
           },
           {
@@ -276,13 +276,13 @@
           "icone": "terminal"
         },
         {
-          "t": "arckhéSEO Method: the 10 steps",
+          "t": "ARCKHÉSEO Method: the 10 steps",
           "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md",
           "icone": "lista"
         },
         {
           "t": "WebMCP Readiness: test your site in the browser",
-          "href": "https://webmcp.arckhé.pro/",
+          "href": "https://webmcp.ARCKHÉ.pro/",
           "icone": "lupa"
         }
       ]

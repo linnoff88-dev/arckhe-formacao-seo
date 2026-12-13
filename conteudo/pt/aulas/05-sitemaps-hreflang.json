@@ -65,7 +65,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Sitemap do arckhé.club", "html": "<p>Primeira URL do sitemap de www.arckhé.club em 19/10/2026:</p><pre>&lt;loc&gt;https://linnoff88-dev.github.io/arckhe-formacao-seo/ rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"es\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;lastmod&gt;2026-10-19&lt;/lastmod&gt;</pre><p>A home muda quando o catálogo muda; por isso a data é a do catálogo.</p>"},
+          {"rot": "Sitemap do ARCKHÉ.club", "html": "<p>Primeira URL do sitemap de www.ARCKHÉ.club em 19/10/2026:</p><pre>&lt;loc&gt;https://linnoff88-dev.github.io/arckhe-formacao-seo/ rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"es\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;lastmod&gt;2026-10-19&lt;/lastmod&gt;</pre><p>A home muda quando o catálogo muda; por isso a data é a do catálogo.</p>"},
           {"rot": "Como ler a contagem", "html": "<ul><li><b>Todas as datas iguais</b> na última linha do comando: provável hora do build.</li><li><b>0 anotações hreflang</b> num sitemap: normal se aquelas páginas não têm tradução; problema se têm.</li><li><b>Mais URLs no sitemap que páginas no site</b>: o sitemap não sai do dado.</li></ul>"}
         ]
       }
@@ -117,7 +117,7 @@
       "links": [
         {"t": "Google: sitemaps (inglês)", "href": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview", "icone": "lupa"},
         {"t": "Google: versões localizadas e hreflang (inglês)", "href": "https://developers.google.com/search/docs/specialty/international/localized-versions", "icone": "camadas"},
-        {"t": "Método arckhéSEO: multilíngue", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md", "icone": "lista"}
+        {"t": "Método ARCKHÉSEO: multilíngue", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md", "icone": "lista"}
       ]
     }
   ]

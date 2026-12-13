@@ -9,7 +9,7 @@
   "objetivo": "rodar o auditoria.sh no seu site e ler cada linha da saída como o buscador lê.",
   "competencias": ["rodar-auditoria-tecnica", "ler-html-do-servidor", "achar-pagina-sem-link"],
   "aprende": [
-    {"t": "Baixar o método arckhéSEO e rodar a auditoria"},
+    {"t": "Baixar o método ARCKHÉSEO e rodar a auditoria"},
     {"t": "Ler redirecionamentos, robots.txt, sitemaps e páginas"},
     {"t": "Achar página sem link interno no HTML"},
     {"t": "Transformar a saída em uma lista de achados"}
@@ -41,7 +41,7 @@
       "sub": "Clique em cada etapa.",
       "passos": [
         {"titulo": "Baixar", "sub": "o método é aberto",
-         "texto": ["O arckhéSEO é público, com licença MIT. Você precisa de um terminal com bash e curl: Mac e Linux já têm; no Windows, use o WSL ou o Git Bash.", "Clone o repositório e entre na pasta."],
+         "texto": ["O ARCKHÉSEO é público, com licença MIT. Você precisa de um terminal com bash e curl: Mac e Linux já têm; no Windows, use o WSL ou o Git Bash.", "Clone o repositório e entre na pasta."],
          "exemplo": {"rot": "Onde está", "texto": "github.com/linnoff88-dev/seo-metodo, pasta tools/."}},
         {"titulo": "Rodar", "sub": "home + 2 páginas",
          "texto": ["Passe o endereço principal e os caminhos das páginas, separados por espaço. Salve a saída num arquivo para comparar depois.", "Leva menos de um minuto num site pequeno."],
@@ -68,7 +68,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Saída em www.arckhé.club", "html": "<p>Trecho do <code>auditoria.sh</code> rodado em 19/10/2026 (robots.txt encurtado):</p><pre>== Redirecionamentos\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/  https://linnoff88-dev.github.io/arckhe-ai/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/  https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 200\n== robots.txt\n  User-Agent: *\n  Allow: /\n  (…)\n== Sitemaps\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ 83 URLs, 60 anotações hreflang\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ 100 URLs, 0 anotações hreflang\n== llms.txt: 200\n== Páginas\n-- /cursos/  [200]\n   title:     Cursos de inteligência artificial, agentes e automação | ARCKHÉ.club\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo/   hreflang:  hrefLang=\"en\" hrefLang=\"es\" hrefLang=\"pt-BR\" hrefLang=\"x-default\"\n   links internos no HTML: 334\n-- /conhecimento/  [200]\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo/   hreflang:\n   links internos no HTML: 58</pre>"},
+          {"rot": "Saída em www.ARCKHÉ.club", "html": "<p>Trecho do <code>auditoria.sh</code> rodado em 19/10/2026 (robots.txt encurtado):</p><pre>== Redirecionamentos\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/  https://linnoff88-dev.github.io/arckhe-ai/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo/  https://linnoff88-dev.github.io/arckhe-formacao-seo/ -&gt; 200\n== robots.txt\n  User-Agent: *\n  Allow: /\n  (…)\n== Sitemaps\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ 83 URLs, 60 anotações hreflang\n  https://linnoff88-dev.github.io/arckhe-formacao-seo/ 100 URLs, 0 anotações hreflang\n== llms.txt: 200\n== Páginas\n-- /cursos/  [200]\n   title:     Cursos de inteligência artificial, agentes e automação | ARCKHÉ.club\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo/   hreflang:  hrefLang=\"en\" hrefLang=\"es\" hrefLang=\"pt-BR\" hrefLang=\"x-default\"\n   links internos no HTML: 334\n-- /conhecimento/  [200]\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo/   hreflang:\n   links internos no HTML: 58</pre>"},
           {"rot": "O caso por trás", "html": "<p>Em 30/09/2026 (commit <code>bc50d11</code>), a página <code>/cursos/</code> virou \"só busca\" e as 310 fichas perderam o único link interno que vinha no HTML do servidor. Na tela parecia tudo certo.</p><p>A correção (<code>8229495</code>) foi um índice recolhido em <code>&lt;details&gt;</code> com todos os links, sem mudança visual. A linha \"links internos no HTML\" da <code>/cursos/</code>, acima, é o retrato depois da correção.</p>"},
           {"rot": "Erros comuns", "html": "<ul><li><b>Olhar só no navegador</b>: o que o JavaScript monta pode não existir para o robô.</li><li><b>Auditar só a home</b>: o problema costuma estar na página de catálogo ou na nova.</li><li><b>Corrigir antes de anotar</b>: sem o retrato de antes, você não sabe se melhorou.</li></ul>"}
         ]
@@ -120,8 +120,8 @@
       "titulo": "Para ir além",
       "links": [
         {"t": "auditoria.sh no GitHub", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/tools/auditoria.sh", "icone": "terminal"},
-        {"t": "Método arckhéSEO: as 10 etapas", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md", "icone": "lista"},
-        {"t": "WebMCP Readiness: teste do site no navegador", "href": "https://webmcp.arckhé.pro/", "icone": "lupa"}
+        {"t": "Método ARCKHÉSEO: as 10 etapas", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md", "icone": "lista"},
+        {"t": "WebMCP Readiness: teste do site no navegador", "href": "https://webmcp.ARCKHÉ.pro/", "icone": "lupa"}
       ]
     }
   ]

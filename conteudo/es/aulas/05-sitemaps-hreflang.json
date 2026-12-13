@@ -142,8 +142,8 @@
         "selo": "real",
         "abas": [
           {
-            "rot": "Sitemap de arckhé.club",
-            "html": "<p>Primera URL del sitemap de www.arckhé.club el 19/10/2026:</p><pre>&lt;loc&gt;https://linnoff88-dev.github.io/arckhe-formacao-seo/ rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"es\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;lastmod&gt;2026-10-19&lt;/lastmod&gt;</pre><p>La home cambia cuando cambia el catálogo; por eso la fecha es la del catálogo.</p>"
+            "rot": "Sitemap de ARCKHÉ.club",
+            "html": "<p>Primera URL del sitemap de www.ARCKHÉ.club el 19/10/2026:</p><pre>&lt;loc&gt;https://linnoff88-dev.github.io/arckhe-formacao-seo/ rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"es\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;lastmod&gt;2026-10-19&lt;/lastmod&gt;</pre><p>La home cambia cuando cambia el catálogo; por eso la fecha es la del catálogo.</p>"
           },
           {
             "rot": "Cómo leer el conteo",
@@ -262,7 +262,7 @@
           "icone": "camadas"
         },
         {
-          "t": "Método arckhéSEO: multilingüe",
+          "t": "Método ARCKHÉSEO: multilingüe",
           "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md",
           "icone": "lista"
         }

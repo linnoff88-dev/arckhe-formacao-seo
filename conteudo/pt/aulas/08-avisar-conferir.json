@@ -128,7 +128,7 @@
       "tipo": "gerador",
       "titulo": "Gere o seu plano com datas",
       "sub": "Escolha a data de início e quanto tempo você tem por semana. O plano respeita o exercício que pede uma semana de espera.",
-      "curso": "arckhéSEO 1 · Fundação",
+      "curso": "ARCKHÉSEO 1 · Fundação",
       "horas_padrao": 3,
       "degraus": [
         {"titulo": "Aula 1 · Como acham o site", "aula": "como-acham"},
@@ -140,7 +140,7 @@
         {"titulo": "Aula 7 · Página rasa", "aula": "pagina-rasa"},
         {"titulo": "Aula 8 · Avisar e conferir", "aula": "avisar-conferir"}
       ],
-      "txt": {"titulo": "Plano — arckhéSEO 1 · Fundação", "inicio": "Início", "ritmo": "Ritmo", "termino": "Término previsto", "ate": "até", "pronto": "pronto quando", "semanas": "semanas", "travou": "## O que travou e o que eu decidi", "h": "h por semana", "exs": "exercícios"}
+      "txt": {"titulo": "Plano — ARCKHÉSEO 1 · Fundação", "inicio": "Início", "ritmo": "Ritmo", "termino": "Término previsto", "ate": "até", "pronto": "pronto quando", "semanas": "semanas", "travou": "## O que travou e o que eu decidi", "h": "h por semana", "exs": "exercícios"}
     },
     {
       "tipo": "resumo",
@@ -157,8 +157,8 @@
       "links": [
         {"t": "IndexNow: documentação (inglês)", "href": "https://www.indexnow.org/", "icone": "megafone"},
         {"t": "avisar_buscadores.sh no GitHub", "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/tools/avisar_buscadores.sh", "icone": "terminal"},
-        {"t": "Área arckhéSEO no Eventos", "href": "https://linnoff88-dev.github.io/arckhe-ai/", "icone": "camadas"},
-        {"t": "Próximo: arckhéSEO 2 · Conteúdo", "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/", "icone": "seta"}
+        {"t": "Área ARCKHÉSEO no Eventos", "href": "https://linnoff88-dev.github.io/arckhe-ai/", "icone": "camadas"},
+        {"t": "Próximo: ARCKHÉSEO 2 · Conteúdo", "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-conteudo-v72/", "icone": "seta"}
       ]
     }
   ]

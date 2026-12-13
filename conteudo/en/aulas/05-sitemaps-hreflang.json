@@ -142,8 +142,8 @@
         "selo": "real",
         "abas": [
           {
-            "rot": "The arckhé.club sitemap",
-            "html": "<p>First URL in the www.arckhé.club sitemap on 10/19/2026:</p><pre>&lt;loc&gt;https://linnoff88-dev.github.io/arckhe-formacao-seo/ rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"es\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;lastmod&gt;2026-10-19&lt;/lastmod&gt;</pre><p>The home page changes when the catalog changes, so its date is the catalog's date.</p>"
+            "rot": "The ARCKHÉ.club sitemap",
+            "html": "<p>First URL in the www.ARCKHÉ.club sitemap on 10/19/2026:</p><pre>&lt;loc&gt;https://linnoff88-dev.github.io/arckhe-formacao-seo/ rel=\"alternate\" hreflang=\"pt-BR\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"en\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"es\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"https://linnoff88-dev.github.io/arckhe-formacao-seo/" /&gt;\n&lt;lastmod&gt;2026-10-19&lt;/lastmod&gt;</pre><p>The home page changes when the catalog changes, so its date is the catalog's date.</p>"
           },
           {
             "rot": "How to read the count",
@@ -262,7 +262,7 @@
           "icone": "camadas"
         },
         {
-          "t": "arckhéSEO Method: multilingual",
+          "t": "ARCKHÉSEO Method: multilingual",
           "href": "https://github.com/linnoff88-dev/arckhe-seo-metodo/blob/main/docs/METODO.md",
           "icone": "lista"
         }
